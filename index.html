@@ -662,28 +662,29 @@ else if (person === "max" && folder === "family") {
         `;
     }
 
- else if (person === "erica" && folder === "gallery") {
+
+else if (person === "erica" && folder === "gallery") {
     content = `
-        DIL0
-        DIL1
+        <h2>MY PHOTO GALLERY</h2>
+        <div class="gallery">
+            <figure>
+                <img src="${person}-photo1.jpg">
+                <figcaption>My favorite memory</figcaption>
+            </figure>
+
+            <figure>
+                <img src="${person}-photo2.jpg">
+                <figcaption>A special moment</figcaption>
+            </figure>
+
+            <figure>
+                <img src="${person}-photo3.jpg">
+                <figcaption>A happy memory</figcaption>
+            </figure>
+        </div>
     `;
 }
-                <figure>
-                    <img src="${person}-photo1.jpg">
-                    <figcaption>My favorite memory</figcaption>
-                </figure>
-                <figure>
-                    <img src="${person}-photo2.jpg">
-                    <figcaption>A special moment</figcaption>
-                </figure>
-                <figure>
-                    <img src="${person}-photo3.jpg">
-                    <figcaption>A happy memory</figcaption>
-                </figure>
-            </div>
-        `;
-    }
-        
+   
 
 else if (person === "max" && folder === "gallery") {
         content = `
